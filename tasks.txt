@@ -1,0 +1,32 @@
+[
+ {
+  "id": 8,
+  "task": "learn more about interfaces in go",
+  "status": "in-progress"
+ },
+ {
+  "id": 9,
+  "task": "do multiple exercises on arrays/slices and pointers",
+  "status": "done"
+ },
+ {
+  "id": 10,
+  "task": "Learn go file structure",
+  "status": "not-done"
+ },
+ {
+  "id": 11,
+  "task": "error handling paterns",
+  "status": "in-progress"
+ },
+ {
+  "id": 12,
+  "task": "middleware and basic routing and net/http",
+  "status": "not-done"
+ },
+ {
+  "id": 14,
+  "task": "Learn more about modules and packages",
+  "status": "not-done"
+ }
+]
